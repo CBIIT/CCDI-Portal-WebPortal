@@ -7,6 +7,7 @@ import Home from '../../pages/landing/landingController';
 import About from '../../pages/about/AboutPage/AboutController';
 import DataUsagePoliciesView from '../../pages/about/DataUsagePoliciesPage/DataUsagePoliciesController';
 import FaqView from '../../pages/about/FaqPage/FaqController';
+import UserGuideView from '../../pages/about/UserGuidePage/UserGuideController';
 import PublicationsView from '../../pages/about/publications/publicationsController';
 import News from '../../pages/news/newsController';
 import DataModelNavigator from '../../pages/dmn/DataModelNavigator';
@@ -54,6 +55,7 @@ const Layout = () => {
           <Route path="/data-usage-policies" element={<DataUsagePoliciesView />} />
           <Route path="/faqs" element={<FaqView />} />
           <Route path="/faq" element={<Navigate to="/faqs" replace />} />
+          <Route path="/user-guide" element={<UserGuideView />} />
           <Route
             path={LEGACY_CCDI_USAGE_INSTRUCTIONS_PDF_PATH}
             element={<LegacyC3dcUserGuideRedirect />}

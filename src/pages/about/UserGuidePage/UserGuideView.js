@@ -471,6 +471,24 @@ const UserGuideBody = styled.div`
     tbody tr:nth-child(odd) {
       background-color: #EFF2F6;
     }
+
+    .userGuideImageContainer {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin: 16px 0;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .userGuideImageContainer img,
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
   }
 
   .subsectionList {
@@ -506,8 +524,8 @@ const UserGuideView = ({ data }) => {
   const [activeId, setActiveId] = useState(() => (sections[0] ? sections[0].id : ''));
   const [openSections, setOpenSections] = useState(() => {
     const initial = {};
-    sections.forEach((sec) => {
-      initial[sec.id] = true;
+    sections.forEach((sec, idx) => {
+      initial[sec.id] = idx === 0;
     });
     return initial;
   });
@@ -548,9 +566,9 @@ const UserGuideView = ({ data }) => {
     }
     setOpenSections((prev) => {
       const next = { ...prev };
-      sections.forEach((sec) => {
+      sections.forEach((sec, idx) => {
         if (next[sec.id] === undefined) {
-          next[sec.id] = true;
+          next[sec.id] = idx === 0;
         }
       });
       return next;

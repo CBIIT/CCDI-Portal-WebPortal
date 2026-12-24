@@ -28,6 +28,11 @@ const UserGuideMarkdown = ({ children }) => {
             {linkChildren}
           </a>
         ),
+        img: ({ node: _img, alt, ...rest }) => (
+          <span className="userGuideImageContainer">
+            <img {...rest} alt={alt || ''} />
+          </span>
+        ),
       }}
     >
       {String(children)}

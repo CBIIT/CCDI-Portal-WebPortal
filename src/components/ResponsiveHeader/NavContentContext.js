@@ -7,8 +7,9 @@ import parseNavMarkdown from '../../bento/parseNavMarkdown';
 
 const NAV_URL = `${env.REACT_APP_STATIC_CONTENT_URL}/navData.md`;
 const PARTICIPANT_INDEX_URL = 'https://ccdi.cancer.gov/ccdi-participant-index';
+const USER_GUIDE_URL = '/user-guide';
 
-function withParticipantIndexLink(items) {
+function normalizeNavLinks(items) {
   if (!Array.isArray(items)) {
     return items;
   }
@@ -21,9 +22,11 @@ function withParticipantIndexLink(items) {
     const link = String(next.link || '');
     if (/participant index/i.test(label) || /ccdi-participant-index/i.test(link)) {
       next.link = PARTICIPANT_INDEX_URL;
+    } else if (/^\/user-guide\.pdf$/i.test(link.trim())) {
+      next.link = USER_GUIDE_URL;
     }
     if (Array.isArray(next.children)) {
-      next.children = withParticipantIndexLink(next.children);
+      next.children = normalizeNavLinks(next.children);
     }
     return next;
   });
@@ -54,10 +57,10 @@ export function NavContentProvider({ children }) {
           return;
         }
         if (parsed) {
-          setNavMobileList(withParticipantIndexLink(parsed.navMobileList));
+          setNavMobileList(normalizeNavLinks(parsed.navMobileList));
           setNavbarSublists({
-            Resources: withParticipantIndexLink(parsed.navbarSublists.Resources || []),
-            About: withParticipantIndexLink(parsed.navbarSublists.About || []),
+            Resources: normalizeNavLinks(parsed.navbarSublists.Resources || []),
+            About: normalizeNavLinks(parsed.navbarSublists.About || []),
           });
         } else {
           setNavMobileList(emptyNav.navMobileList);

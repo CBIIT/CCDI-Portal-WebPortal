@@ -130,8 +130,8 @@ const UserGuideBody = styled.div`
     border: 2px solid #08838D;
     border-radius: 5px;
     background: #FFFFFF;
-    color: #477C90;
-    -webkit-text-fill-color: #477C90;
+    color: #407184;
+    -webkit-text-fill-color: #407184;
     font-family: Poppins, sans-serif;
     font-weight: 500;
     font-style: normal;
@@ -187,8 +187,8 @@ const UserGuideBody = styled.div`
     padding: 14px 16px;
     border: none;
     background: #FFFFFF;
-    color: #477C90;
-    -webkit-text-fill-color: #477C90;
+    color: #407184;
+    -webkit-text-fill-color: #407184;
     font-family: Poppins, sans-serif;
     font-weight: 500;
     font-style: normal;
@@ -229,25 +229,25 @@ const UserGuideBody = styled.div`
     font-size: 18.5px;
     line-height: 20px;
     letter-spacing: -0.002em;
-    color: #477C90;
+    color: #407184;
     cursor: pointer;
     transition: background-color 0.15s ease, color 0.15s ease;
 
     &:hover {
       background-color: #F2F7F8;
-      color: #477C90;
+      color: #407184;
     }
   }
 
   .navButtonActive {
-    background-color: #F2F7F8;
+    background-color: #EFF8F6;
     font-family: Poppins, sans-serif;
     font-weight: 600;
     font-style: normal;
     font-size: 18.5px;
     line-height: 20px;
     letter-spacing: -0.002em;
-    color: #477C90;
+    color: #407184;
   }
 
   .pdfCard {

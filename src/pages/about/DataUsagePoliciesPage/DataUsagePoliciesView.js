@@ -113,7 +113,7 @@ const DataUsagePoliciesBody = styled.div`
 
     .navTopicItem {
         margin-bottom: 20px;
-        color: #477C90;
+        color: #407184;
         text-decoration: none;
         font-family: Inter;
         font-weight: 400;
@@ -125,14 +125,14 @@ const DataUsagePoliciesBody = styled.div`
     .selected {
         font-family: Inter;
         font-weight: 600;
-        color: #477C90;
+        color: #407184;
     }
 
     .navTopicItem:hover {
         cursor: pointer;
         font-family: Inter;
         font-weight: 600;
-        color: #477C90;
+        color: #407184;
     }
 
     .subtitle {

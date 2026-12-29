@@ -92,7 +92,7 @@ const FaqBody = styled.div`
     gap: 12px;
     padding: 14px 20px;
     border-top: 1px solid #D9D9D9;
-    color: #05555C;
+    color: #407184;
     font-family: Poppins, sans-serif;
     font-weight: 500;
     font-style: normal;
@@ -108,13 +108,13 @@ const FaqBody = styled.div`
   }
 
   .navTopicItem:hover {
-    color: #00838F;
+    color: #407184;
     font-weight: 600;
   }
 
   .navTopicItem.selected {
     background: #EBF7F8;
-    color: #4D7C8A;
+    color: #407184;
     font-weight: 700;
   }
 
@@ -151,8 +151,8 @@ const FaqBody = styled.div`
     border: 2px solid #08838D;
     border-radius: 5px;
     background: #FFFFFF;
-    color: #0A5E63;
-    -webkit-text-fill-color: #0A5E63;
+    color: #407184;
+    -webkit-text-fill-color: #407184;
     font-family: Open Sans, sans-serif;
     font-size: 15px;
     font-weight: 400;
@@ -164,8 +164,8 @@ const FaqBody = styled.div`
   }
 
   .mobileFilterTriggerLabel {
-    color: #0A5E63;
-    -webkit-text-fill-color: #0A5E63;
+    color: #407184;
+    -webkit-text-fill-color: #407184;
   }
 
   .mobileFilter.open .mobileFilterTrigger {
@@ -211,8 +211,8 @@ const FaqBody = styled.div`
     padding: 14px 16px;
     border: none;
     background: #FFFFFF;
-    color: #0A5E63;
-    -webkit-text-fill-color: #0A5E63;
+    color: #407184;
+    -webkit-text-fill-color: #407184;
     font-family: Poppins, sans-serif;
     font-weight: 500;
     font-style: normal;
@@ -227,7 +227,7 @@ const FaqBody = styled.div`
   }
 
   .mobileFilterMenu li:nth-child(odd) .mobileFilterOption {
-    background: #F4F5F5;
+    background: #EBF7F8;
   }
 
   .mobileFilterMenu li:nth-child(even) .mobileFilterOption {
